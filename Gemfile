@@ -1,5 +1,10 @@
 source 'https://rubygems.org'
 
+gem 'jekyll', '~> 4.4.1'
+gem 'tzinfo', '~> 2.0'
+gem 'tzinfo-data', platforms: [:mingw, :x64_mingw, :mswin]
+
+
 group :jekyll_plugins do
   gem 'jekyll', '~> 4.4.1'
   gem 'jekyll-feed'
