@@ -6,7 +6,6 @@ gem 'tzinfo-data', platforms: [:mingw, :x64_mingw, :mswin]
 
 
 group :jekyll_plugins do
-  gem 'jekyll', '~> 4.4.1'
   gem 'jekyll-feed'
   gem 'jekyll-sitemap'
   gem 'jekyll-redirect-from'
