@@ -36,3 +36,41 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+
+
+/* Reduce Academic Pages Footer Height */
+
+.page__footer {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.page__footer footer {
+  padding: 8px 20px !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+}
+
+.page__footer-follow {
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+}
+
+.page__footer-follow .social-icons {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page__footer-follow .social-icons li {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page__footer-copyright {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
