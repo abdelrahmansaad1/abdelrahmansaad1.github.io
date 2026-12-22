@@ -1,14 +1,31 @@
 ---
-title: "Paper Title Number 1"
+title: "Predicting Drug Interaction With Adenosine Receptors Using Machine Learning and SMOTE Techniques"
 collection: publications
 category: manuscripts
 permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2009-10-01
-venue: 'Journal 1'
+excerpt: 'Cancer is one of the most influential factors causing death in the world. Adenosine which is a molecule, found in all human cells by coupling with G protein it turns into an adenosine receptor. Adenosine receptor is an important target for cancer therapy. Adenosine stops the growth of malignant tumor cells such as lymphoma, melanoma and prostate carcinoma. Adenosine is activated by interacting with drugs to stop tumor cells from spreading and cure cancer disease. This research aims to predict drugs and potential drug candidates that interact with adenosine receptors. We built a machine learning model using three different classification techniques: Random Forest (RF), Decision Tree (DT) and Support Vector Machine (SVM) then we chose the best technique after comparing the results. Unlike other researches, we used the drug side effect integrated into drug fingerprint as a feature to train our model to classify drugs (interacting and non-interacting) with adenosine receptors. We ranked the interacting drugs with adenosine receptors based on drug side effects to find the most preferred drug (least side effect) among several drugs, which helps in drug design. Most existing datasets contain drugs, targets and the interactions between them, neglecting drug side effects. We formed a new dataset that has the drug side effect. The new dataset is composed of 400 drugs, 794 targets and 3990 drug side effects. Since the dataset was imbalanced we applied Synthetic Minority Oversampling Technique (SMOTE). After conducting experiments, RF achieved the best classification performance with an accuracy of 75.09%.'
+date: 2019-10-01
+venue: 'IEEE Access'
 slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://academicpages.github.io/files/paper1.pdf'
-bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
-citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+paperurl: 'https://academicpages.github.io/files/P3.pdf'
+bibtexurl: 'https://academicpages.github.io/files/bibtex3.bib'
+citation: 'A. I. Saad, Y. M. K. Omar and F. A. Maghraby, "Predicting Drug Interaction With Adenosine Receptors Using Machine Learning and SMOTE Techniques," in <i>IEEE Access</i>, vol. 7, pp. 146953-146963, 2019, doi: <a href="https://doi.org/10.1109/ACCESS.2019.2946314" target="_blank">10.1109/ACCESS.2019.2946314</a>.'
 ---
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+
+
+Cancer occurs in the form of malignant tumor cause spreading abnormal cells throughout the whole body. There are several types of cancer affecting body organs such as Leukemia cancer forming blood tissues in bone marrow, Myeloma and Lymphoma, which attacks the immune system and weakens it. Finally, the carcinoma that affects the skin or the tissues of the body organs such as the prostate. There are also other types of cancer like sarcoma (affects connecting tissues ex. cartilage), brain and spinal cord cancers. In this study, we focus on blood, skin and immune system cancer types.
+
+According to the National Cancer Institute, 1,735,350 new cases are going underdiagnosis in USA and 609,640 people are going to die as a result of the disease. There are several ways to cure cancer such as radiotherapy and chemotherapy. A patient is subjected to radiotherapy. Radiotherapy is therapy using radio waves to control or kill malignant cells while chemotherapy (hormonal thereby) is using chemical drugs to treat the damaged cells which are our concern in this study. Studies prove the presence of high-level ratios of adenosine molecules in cancer tissues. Chemical drugs are a good option to treat these molecules. This adenosine molecule showed a great impact on the growth of tumor cells, which presented an important medical field called drug discovery (drug repositioning).
+
+Diseases are cured by drugs such as cancer in our study by interacting with the target (adenosine). Drugs are designed and tested before using them this process is called drug discovery. Discovering drugs and make use of them require huge time and cost. Machine learning facilitates predicting drug-target interactions and enhances the drug discovery process in addition to developing new applications for the existing drugs.
+
+Algorithms and machine learning models help a lot in predicting drug-target interaction by reducing cost and time contrast to the molecular docking which simulates the targets in a 3D form, but it cannot simulate all the targets since they should have special features as an input which don’t exist for all targets. Computational models used in predicting drug-target interaction are classified to supervised machine learning and semi-supervised machine learning. Supervised machine learning where input and output data are known for classification. In drug-target interaction (DTI) known drug- target interacting pairs are considered positively labeled while the non-interacting ones are considered negatively labeled. Classification models use these labels in training. In semi-supervised machine learning, only some of the data is labeled while the majority are unlabeled. These unlabeled data can reduce the accuracy of the classifier, which leads to bad results.
+
+Adenosine molecule effects appear when it interacts with G-protein coupled, as a result, Adenosine A3, A1 and A2a are formed. Gi and Gq proteins interact with adenosine molecule to form A3 while pertussis toxin-sensitive G proteins (Gi0, Gi1, Gi2 and G3) form A1 and finally the A2a results from interacting with Gs and Golf proteins. A3 receptors are found in tumor cells in the form of HL60 and K562 leukemia while A1 receptors are found in human melanoma A375 cell lines and finally, A2a receptors are found in various cells such as Jurkat lymphoma. Every type of these receptors has a significant role in treating cancer. These receptors are activated using drugs which in turn fight cancer.
+
+The Drug side effect has a great influence on the process of drug design. According to DrugBank, the total drugs are 10562 but only the approved drugs are 3254 which are eligible to be used by patients due to their accepted side effects. In 2016, Coelho et al. proposed that integrating drug side effects to other features would enhance drug-target interaction prediction.
+
+Since previous studies, focused on matching drugs and targets in terms of interaction and neglecting their relation (application) to the medical field. Also, they generated drug descriptors from the compound’s chemical structure and neglected an important feature such as drug side effects. In addition, we ranked the predicted drugs based on the number of side effects that will help pharmaceutical and doctors in drug design.
+
+Based on the literature survey most of the existing drug target datasets are imbalanced as the count of non-interacting drugs is more than the count of the interacting ones so we applied SMOTE technique to balance our dataset.
+

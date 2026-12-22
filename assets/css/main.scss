@@ -8,6 +8,7 @@
    sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -74,3 +75,86 @@
   line-height: 1.5 !important;
 }
 
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Teaching Page */
+
+.teaching-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  width: 100%;
+  margin: 25px auto;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.teaching-column {
+  min-width: 0;
+  text-align: center;
+}
+
+.teaching-column h3 {
+  font-size: 1.15em;
+  font-weight: 500;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+.teaching-column p {
+  text-align: center;
+  line-height: 1.6;
+}
+
+.teaching-column ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.teaching-column li {
+  line-height: 1.6;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .teaching-overview {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+.archive__item-excerpt,
+.page__content p {
+  font-size: 1em;
+  line-height: 1.7;
+}
+
+/* ORCID Images at Bottom of Publications Page */
+
+.publications-footer-images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin: 50px auto 30px;
+}
+
+.publications-footer-images img {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .publications-footer-images {
+    gap: 20px;
+  }
+
+  .publications-footer-images img {
+    width: 130px;
+  }
+}

@@ -30,3 +30,16 @@ Education
 
 - B.S. in Information Systems, 2015, Arab Academy for Science, Technology & Maritime Transport, Egypt
 
+
+<div style="display: flex; justify-content: center; align-items: center; width: 100%; margin: 30px auto;">
+
+  <div
+    data-iframe-width="150"
+    data-iframe-height="270"
+    data-share-badge-id="ffa24356-8370-4a56-aa61-572f4de4fe02"
+    data-share-badge-host="https://www.credly.com">
+  </div>
+
+</div>
+
+<script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>

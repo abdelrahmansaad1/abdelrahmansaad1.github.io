@@ -1,3 +1,5 @@
+{% comment %}
+
 {% include base_path %}
 
 {% if post.header.teaser %}
@@ -40,3 +42,6 @@
     {% if post.excerpt %}<div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>{% endif %}
   </article>
 </div>
+
+{% endcomment %}
+

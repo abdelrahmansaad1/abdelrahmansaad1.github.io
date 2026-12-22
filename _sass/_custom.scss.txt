@@ -1,0 +1,54 @@
+
+/* Teaching Page - Three Column Layout */
+
+.teaching-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  width: 100%;
+  margin: 25px auto;
+  padding: 10px 0 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.teaching-column {
+  text-align: center;
+  padding: 0 10px;
+}
+
+.teaching-column h3 {
+  font-size: 1.15em;
+  font-weight: 500;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+.teaching-column p {
+  font-size: 1em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.teaching-column ul {
+  text-align: left;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.teaching-column li {
+  font-size: 1em;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .teaching-overview {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .teaching-column {
+    padding: 0 15px;
+  }
+}
