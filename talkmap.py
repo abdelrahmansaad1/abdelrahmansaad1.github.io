@@ -26,9 +26,18 @@ title = ""
 
 # Perform geolocation
 for file in g:
+
+    print(f"Processing file: {file}")
+
     # Read the file
-    data = frontmatter.load(file)
-    data = data.to_dict()
+    try:
+        data = frontmatter.load(file)
+        data = data.to_dict()
+
+    except Exception as ex:
+        print(f"ERROR in file: {file}")
+        print(f"Error details: {ex}")
+        continue
 
     # Press on if the location is not present
     if 'location' not in data:
@@ -38,16 +47,22 @@ for file in g:
     title = data['title'].strip()
     venue = data['venue'].strip()
     location = data['location'].strip()
+
     description = f"{title}<br />{venue}; {location}"
 
     # Geocode the location and report the status
     try:
-        location_dict[description] = geocoder.geocode(location, timeout=TIMEOUT)
+        location_dict[description] = geocoder.geocode(
+            location, timeout=TIMEOUT
+        )
         print(description, location_dict[description])
+
     except ValueError as ex:
         print(f"Error: geocode failed on input {location} with message {ex}")
+
     except GeocoderTimedOut as ex:
         print(f"Error: geocode timed out on input {location} with message {ex}")
+
     except Exception as ex:
         print(f"An unhandled exception occurred while processing input {location} with message {ex}")
 
