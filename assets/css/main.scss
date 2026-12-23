@@ -158,3 +158,32 @@ p {
     width: 130px;
   }
 }
+
+/* Fix sidebar overlap on mobile devices */
+@media screen and (max-width: 768px) {
+
+  .sidebar {
+    position: static !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 25px 0 !important;
+  }
+
+  .page {
+    width: 100% !important;
+    float: none !important;
+    margin-left: 0 !important;
+  }
+
+  .page__content {
+    width: 100% !important;
+    float: none !important;
+    margin-left: 0 !important;
+  }
+
+  .page__inner-wrap {
+    width: 100% !important;
+  }
+
+}
