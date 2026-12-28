@@ -34,31 +34,41 @@ The main goal is to help business users understand sales performance, identify o
   <figure>
     <img src="/images/Executive-Overview.png"
          alt="Dashboard">
-    <figcaption>Dashboard</figcaption>
+    <figcaption style="text-align: center !important; display: block; width: 100%;">
+  Dashboard
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/Product-Performance.png"
          alt="Products overview">
-    <figcaption>Products overview</figcaption>
+       <figcaption style="text-align: center !important; display: block; width: 100%;">
+  Products overview
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/Customer-Geographic-Analysis.png"
          alt="Customer analysis">
-    <figcaption>Customer analysis</figcaption>
+       <figcaption style="text-align: center !important; display: block; width: 100%;">
+Customer analysis
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/Sales-Trends-Time-Analysis.png"
          alt="Sales insights">
-    <figcaption>Sales insights</figcaption>
+           <figcaption style="text-align: center !important; display: block; width: 100%;">
+Sales insights
+</figcaption>
   </figure>
 
  <figure style="grid-column: 1 / -1; width: 50%; justify-self: center;">
     <img src="/images/Ask-Mobilytics.png"
          alt="Ask mobilytics">
-    <figcaption>Ask mobilytics</figcaption>
+           <figcaption style="text-align: center !important; display: block; width: 100%;">
+Ask mobilytics
+</figcaption>
   </figure>
 
 </div>
@@ -98,38 +108,50 @@ The project consists of two modules:
   <figure>
     <img src="/images/PolyDSS-model-flow.png"
          alt="An overview of the PolyDSS model flow for polyp segmentation and classification">
-    <figcaption>An overview of the PolyDSS model flow for polyp segmentation and classification</figcaption>
+              <figcaption style="text-align: center !important; display: block; width: 100%;">
+An overview of the PolyDSS model flow for polyp segmentation and classification
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/seg-class.png"
          alt="Analysis of the segmentation and classification module’s results">
-    <figcaption>Analysis of the segmentation and classification module’s results</figcaption>
+    <figcaption style="text-align: center !important; display: block; width: 100%;">
+Analysis of the segmentation and classification module’s results
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/gui1.png"
          alt="GUI design to aid medical professionals in segmenting and classifying polyps">
-    <figcaption>GUI design to aid medical professionals in segmenting and classifying polyps</figcaption>
+    <figcaption style="text-align: center !important; display: block; width: 100%;">
+GUI design to aid medical professionals in segmenting and classifying polyps
+</figcaption>
   </figure>
 
   <figure>
     <img src="/images/gui2.png"
          alt="GUI in action (output) where the segmented and classified image appears supplemented by the predicted class value, class risk, resection recommendation, and doctor’s final decision">
-    <figcaption>GUI in action (output) where the segmented and classified image appears supplemented by the predicted class value, class risk, resection recommendation, and doctor’s final decision</figcaption>
+ <figcaption style="text-align: center !important; display: block; width: 100%;">
+GUI in action (output) where the segmented and classified image appears supplemented by the predicted class value, class risk, resection recommendation, and doctor’s final decision
+</figcaption>
   </figure>
 
  <figure>
     <img src="/images/output.png"
          alt="The final step that displays the user’s recorded decision on the final image">
-    <figcaption>The final step that displays the user’s recorded decision on the final image</figcaption>
+    <figcaption style="text-align: center !important; display: block; width: 100%;">
+The final step that displays the user’s recorded decision on the final image
+</figcaption>
   </figure>
 
 
  <figure>
     <img src="/images/guicalendar.png"
          alt="Patient cases screen, from which the user can retrieve patient files after selecting a specific date or search by patient case number">
-    <figcaption>Patient cases screen, from which the user can retrieve patient files after selecting a specific date or search by patient case number</figcaption>
+   <figcaption style="text-align: center !important; display: block; width: 100%;">
+Patient cases screen, from which the user can retrieve patient files after selecting a specific date or search by patient case number
+</figcaption>
   </figure>
 
 </div>

@@ -217,10 +217,23 @@ p {
   border-radius: 8px;
 }
 
-.page__content .project-images figcaption {
-  width: 100%;
-  margin-top: 10px;
+/* Center Project Images and Captions */
+
+.page__content .project-images figure {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
   text-align: center !important;
+}
+
+.page__content .project-images figure figcaption {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  text-align: center !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
   font-size: 0.9em;
   color: #555;
 }
