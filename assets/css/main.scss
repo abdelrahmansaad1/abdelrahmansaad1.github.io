@@ -189,51 +189,59 @@ p {
 }
 
 
-.project-images {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+/* Projects Images Layout */
+
+.page__content .project-images {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   gap: 25px;
-  margin: 25px 0;
-  justify-items: center;
-
-  figure {
-    margin: 0;
-    width: 100%;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  img {
-    width: 100%;
-    height: 260px;
-    object-fit: contain;
-    border-radius: 8px;
-  }
-
-  figcaption {
-    width: 100%;
-    margin-top: 10px;
-    text-align: center;
-    font-size: 0.9em;
-    color: #555;
-  }
-
-  /* Center a single image in the last row */
-  figure:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: 50%;
-  }
+  width: 100%;
+  margin: 25px auto;
+  align-items: start;
 }
 
-@media (max-width: 600px) {
-  .project-images {
-    grid-template-columns: 1fr;
+.page__content .project-images figure {
+  width: 100%;
+  min-width: 0;
+  margin: 0 !important;
+  text-align: center;
+  box-sizing: border-box;
+}
 
-    figure:last-child:nth-child(odd) {
-      grid-column: auto;
-      width: 100%;
-    }
+.page__content .project-images img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.page__content .project-images figcaption {
+  width: 100%;
+  margin-top: 10px;
+  text-align: center !important;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Center the last image when the total is odd */
+
+.page__content .project-images figure:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: 50%;
+  justify-self: center;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+  .page__content .project-images {
+    grid-template-columns: 1fr !important;
+  }
+
+  .page__content .project-images figure:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: 100%;
   }
 }

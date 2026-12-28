@@ -29,8 +29,8 @@ The main goal is to help business users understand sales performance, identify o
 ### Project snapshots
 
 <!-- Add your screenshots to images/projects/ and update these filenames. -->
-<div class="project-images">
-
+<div class="project-images"
+     style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px; width: 100%;">
   <figure>
     <img src="/images/Executive-Overview.png"
          alt="Dashboard">
@@ -55,7 +55,7 @@ The main goal is to help business users understand sales performance, identify o
     <figcaption>Sales insights</figcaption>
   </figure>
 
- <figure>
+ <figure style="grid-column: 1 / -1; width: 50%; justify-self: center;">
     <img src="/images/Ask-Mobilytics.png"
          alt="Ask mobilytics">
     <figcaption>Ask mobilytics</figcaption>
@@ -93,8 +93,8 @@ The project consists of two modules:
 ### Project snapshots
 
 <!-- Add your screenshots to images/projects/ and update these filenames. -->
-<div class="project-images">
-
+<div class="project-images"
+     style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px; width: 100%;">
   <figure>
     <img src="/images/PolyDSS-model-flow.png"
          alt="An overview of the PolyDSS model flow for polyp segmentation and classification">
