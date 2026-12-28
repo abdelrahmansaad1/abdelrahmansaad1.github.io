@@ -187,3 +187,53 @@ p {
   }
 
 }
+
+
+.project-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin: 25px 0;
+  justify-items: center;
+
+  figure {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+  }
+
+  /* Center a single image in the last row */
+  figure:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: 50%;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-images {
+    grid-template-columns: 1fr;
+
+    figure:last-child:nth-child(odd) {
+      grid-column: auto;
+      width: 100%;
+    }
+  }
+}
