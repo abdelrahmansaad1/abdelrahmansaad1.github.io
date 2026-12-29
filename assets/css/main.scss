@@ -258,3 +258,240 @@ p {
     width: 100%;
   }
 }
+
+/* Inline Header Search */
+
+.inline-search {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 45px;
+  padding: 5px 15px;
+  box-sizing: border-box;
+}
+
+.inline-search.active {
+  display: flex;
+}
+
+.inline-search input {
+  flex: 1;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 10px;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+  font-size: 1em;
+}
+
+.inline-search button {
+  border: 0;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.inline-search i {
+  color: #777;
+}
+
+#site-nav.search-hidden {
+  display: none;
+}
+
+
+
+/* Header Search Results */
+.inline-search {
+  position: relative;
+}
+
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.search-result-item {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  color: #333 !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid #eee;
+  box-sizing: border-box;
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.search-result-item:hover {
+  background: #f5f8fc;
+  color: #0077b5 !important;
+}
+
+.search-no-results {
+  padding: 12px 16px;
+  color: #777;
+}
+
+.search-result-description {
+  margin-top: 5px;
+  font-size: 0.85em;
+  color: #777;
+  line-height: 1.5;
+}
+
+.search-results mark {
+  background-color: #fff0a8;
+  color: #222;
+  font-weight: 700;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+/* Highlight search result inside pages */
+
+mark.search-page-highlight {
+  background-color: #ffe58a !important;
+  color: #222 !important;
+  font-weight: 700 !important;
+  padding: 2px 4px;
+  border-radius: 3px;
+  scroll-margin-top: 100px;
+}
+
+
+/* Remove border around header search icon */
+
+#search-open,
+#search-open:hover,
+#search-open:focus,
+#search-open:active {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 8px !important;
+  border-radius: 0 !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+}
+
+#search-open i,
+#search-open svg {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+
+/* =========================================
+   Header Navigation - Rob Williams Style
+========================================= */
+
+$nav-accent: #609DBD;
+
+/* Normal navigation links */
+.masthead__menu-item a,
+.greedy-nav .visible-links a {
+  color: #555 !important;
+  text-decoration: none !important;
+  border-bottom: 3px solid transparent !important;
+  padding-bottom: 8px !important;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Hover effect */
+.masthead__menu-item a:hover,
+.greedy-nav .visible-links a:hover {
+  color: $nav-accent !important;
+  border-bottom-color: $nav-accent !important;
+}
+
+/* Active/current page */
+.masthead__menu-item a.active,
+.masthead__menu-item a[aria-current="page"],
+.greedy-nav .visible-links a.active,
+.greedy-nav .visible-links a[aria-current="page"],
+.masthead__menu-item.active > a {
+  color: $nav-accent !important;
+  border-bottom: 3px solid $nav-accent !important;
+}
+
+/* Search icon - no surrounding box */
+#search-open {
+  color: #555 !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 8px !important;
+}
+
+#search-open:hover {
+  color: $nav-accent !important;
+}
+
+#search-open i,
+#search-open svg {
+  color: inherit !important;
+  stroke: currentColor !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Search close icon */
+#search-close {
+  color: #555 !important;
+}
+
+#search-close:hover {
+  color: $nav-accent !important;
+}
+
+/* Remove default grey navigation underline */
+
+.greedy-nav .visible-links a::before,
+.greedy-nav .visible-links a::after,
+.masthead__menu-item a::before,
+.masthead__menu-item a::after {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Blue underline only on hover and active page */
+
+.greedy-nav .visible-links a:hover,
+.greedy-nav .visible-links a:focus,
+.greedy-nav .visible-links a.active,
+.greedy-nav .visible-links a[aria-current="page"],
+.masthead__menu-item a:hover,
+.masthead__menu-item a.active,
+.masthead__menu-item a[aria-current="page"] {
+  border-bottom: 3px solid #609DBD !important;
+  color: #609DBD !important;
+}
+
+/* Normal links have no underline */
+
+.greedy-nav .visible-links a,
+.masthead__menu-item a {
+  border-bottom: 3px solid transparent !important;
+}

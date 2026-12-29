@@ -25,11 +25,11 @@ author:
   # Biographic information
   avatar           : "pprofile.PNG"
   name             : "Abdelrahman Saad"
-  pronouns         : "He/Him"  
-  bio              : "Assistant Professor | Loyola University Neworleans"
+  #pronouns         : "He/Him"  
+  bio              : "Assistant Professor"
   location         : "USA"
   employer         : "Loyola University"
-  uri              : "https://www.loyno.edu/"
+  #uri              : "https://www.loyno.edu/"
   email            : "aisaad@loyno.edu" 
 
   # Academic websites
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "abdelrahmansaad1"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -165,6 +165,7 @@ include:
   - .htaccess
   - _pages
   - files
+  - search.json
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -361,3 +362,10 @@ compress_html:
   comments: ["<!-- ", " -->"]
   ignore:
     envs: development
+
+# Site Search
+search: true
+search_full_content: true
+
+lunr:
+  search_within_pages: true

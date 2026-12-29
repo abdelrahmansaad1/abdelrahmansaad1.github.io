@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{% assign allowed_urls = "/,/cv/,/teaching/,/portfolio/,/publications/,/office-hours/" | split: "," %}
+{% assign first_item = true %}
+{% for item in site.pages %}
+  {% if item.title != nil and allowed_urls contains item.url %}
+    {% unless first_item %},{% endunless %}
+    {
+      "title": {{ item.title | jsonify }},
+      "url": {{ item.url | relative_url | jsonify }},
+      "content": {{ item.content | strip_html | normalize_whitespace | jsonify }}
+    }
+    {% assign first_item = false %}
+  {% endif %}
+{% endfor %}
+]
