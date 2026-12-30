@@ -74,11 +74,10 @@ function updateNav() {
 $(window).on('resize', function () {
   updateNav();
 });
+
 if (screen.orientation && typeof screen.orientation.addEventListener === "function") {
   screen.orientation.addEventListener("change", updateNav);
-} {
-  updateNav();
-});
+}
 
 $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
